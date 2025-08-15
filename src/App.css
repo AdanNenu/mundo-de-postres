@@ -1,0 +1,36 @@
+/* App.css */
+
+/* 1. Ajustes globales */
+html, body, #root, .App {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido-principal {
+  flex: 1;
+}
+
+
+@media screen and (orientation: portrait) {
+	.contenido-principal {
+		padding-bottom: 4rem;
+	}
+}
+
+
+/* 2. Clase principal App */
+.App {
+  width: 100%;
+  min-height: 100vh;      /* 👈 cambia a min-height aquí también */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:flex-start; /* 👈 cambia a flex-start si quieres scroll */
+  padding-bottom: 0;   /* 👈 agrega espacio abajo para asegurar scroll */
+}
