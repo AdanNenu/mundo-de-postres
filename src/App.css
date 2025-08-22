@@ -34,3 +34,12 @@ html, body, #root, .App {
   justify-content:flex-start; /* 👈 cambia a flex-start si quieres scroll */
   padding-bottom: 0;   /* 👈 agrega espacio abajo para asegurar scroll */
 }
+
+
+.fondo-repetido {
+  background-image: url('./fondo.png'); /* O .png si aplica */
+  background-repeat: repeat;
+   background-size: 300px 300px; /* o ponle un tamaño específico como 100px 100px si quieres que el patrón sea más pequeño */
+  background-position: top left;
+}
+

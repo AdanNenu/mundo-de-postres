@@ -51,7 +51,7 @@
 }
 
 .boton a {
-  background-color: #25d366;
+  background-color: #FF76B4; /*Color WA: #25d366 y #1ebe57*/
   color: white;
   padding: 10px 20px;
   text-decoration: none;
@@ -61,7 +61,7 @@
 }
 
 .boton a:hover {
-  background-color: #1ebe57;
+  background-color: #FF52A0;
 }
 
 .logo-header {
@@ -273,9 +273,5 @@
 
 
 .fondo-repetido {
-  background-image: url('./fondo.png'); /* O .png si aplica */
-  background-repeat: repeat;
-   background-size: 200px 200px; /* o ponle un tamaño específico como 100px 100px si quieres que el patrón sea más pequeño */
-  background-position: top left;
+  background-color: transparent; /* Fondo transparente */
 }
-

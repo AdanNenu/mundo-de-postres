@@ -98,7 +98,7 @@
     width: 100%;
     z-index: 999;
 	
-	background-color: rgba(0, 51, 102, 0.3); /* dorado con transparencia */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient */
 	backdrop-filter: blur(8px);
 	-webkit-backdrop-filter: blur(8px);
 
@@ -129,7 +129,7 @@ button {
     gap: 10px; /* espacio entre botones */
     background-color: transparent;
 	justify-content: flex-end;
-	background-color: rgba(0, 51, 102, 0.3); /* dorado con transparencia */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient */
 	backdrop-filter: blur(8px);
 	-webkit-backdrop-filter: blur(8px);
 	
@@ -167,7 +167,7 @@ button {
     gap: 8vh;
     overflow-y: auto; /* Permite scroll */
 	justify-content: flex-end;
-	background-color: rgba(0, 51, 102, 0.3); /* dorado con transparencia */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient */
 	backdrop-filter: blur(8px);
 	-webkit-backdrop-filter: blur(8px);
 	padding: 2vh 2vh 2vh 2vh !important;
@@ -366,7 +366,7 @@ button {
   padding: 0.5rem;
   overflow: visible;
   z-index: 9999;
-  background-color: rgba(255, 255, 255, 0.3); /* fondo blanco semi-transparente */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient colapsadas*/
   backdrop-filter: blur(10px); /* desenfoque del fondo */
   -webkit-backdrop-filter: blur(10px); /* para compatibilidad con Safari */
   border-radius: 8px;
@@ -387,7 +387,7 @@ button {
   white-space: nowrap;
   margin-top: 0.5rem;
   z-index: 9999;
-  background-color: rgba(255, 255, 255, 0.3); /* fondo blanco semi-transparente */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient colapsada*/
   backdrop-filter: blur(10px); /* desenfoque del fondo */
   -webkit-backdrop-filter: blur(10px); /* para compatibilidad con Safari */
   border-radius: 8px;
@@ -459,7 +459,7 @@ button {
     transform: translateY(-50%);
     display: flex;
     flex-direction: column;
-	background-color: rgba(0, 51, 102, 0.3); /* dorado con transparencia */
+	background-color: rgba(255, 118, 180, 0.3); /* gradient escritorio*/
     backdrop-filter: blur(8px);
     padding: 0.8rem;
     border-radius: 12px;
