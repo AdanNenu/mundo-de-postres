@@ -30,23 +30,28 @@ function App() {
       case 'home':
         return <Home key="home" />;
       case 'visor':
-        return <Visor key="visor" />;
+        return <Visor key="visor" />;//Imagenes 1 a 1
       case 'anuncio':
-        return <Anuncio key="anuncio" />;
+        return <Anuncio key="anuncio" />;//Video mp4
       case 'comida':
-        return <Comida key="comida" />;
+        return <Comida key="comida" />; //Video mp4
       case 'bebidas':
-        return <Bebidas key="bebidas" />;
+        return <Bebidas key="bebidas" />;//Video mp4
       case 'postres':
-        return <Postres key="postres" />;
+        return <Postres key="postres" />;//Video mp4
       case 'secciona':
-        return <SeccionA key="secciona" />;
+        return <SeccionA key="secciona" />;//Web Responsive Galeria Interactiva
       case 'seccionb':
-        return <SeccionB key="seccionb" />;
+        return <SeccionB key="seccionb" />;//Web Responsive Galeria Interactiva
       case 'seccionc':
-        return <SeccionC key="seccionc" />;
-      default:
-        return <Home key="home" />;
+        return <SeccionC key="seccionc" />;//Web Responsive Galeria Interactiva
+      case 'secciona':
+        return <SeccionACanva key="seccionacanva" />;//Sección para lienzo Canva URL
+      case 'seccionb':
+        return <SeccionBCanva key="seccionbcanva" />;//Sección para lienzo Canva URL
+      case 'seccionc':
+        return <SeccionCCanva key="seccionccanva" />;//Sección para lienzo Canva URL
+        return <Home key="home" />;//Contactnos, misión, visión
     }
   };
 
